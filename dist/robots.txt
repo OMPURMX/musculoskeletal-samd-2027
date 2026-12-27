@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /admin
+Disallow: /api/
+Disallow: /registration
+Disallow: /reception
+
+Sitemap: https://musculoskeletal-samd-2027.pages.dev/sitemap.xml
